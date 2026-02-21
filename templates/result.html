@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Prediction Result</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 30px;
+      background-color: #f9f9f9;
+      text-align: center;
+    }
+    .card {
+      display: inline-block;
+      background: white;
+      padding: 20px 40px;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+    h2 {
+      color: #333;
+    }
+    .benign {
+      color: green;
+    }
+    .malignant {
+      color: red;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h2>Breast Cancer Prediction Result</h2>
+    <p class="{{ 'malignant' if prediction == 'Malignant' else 'benign' }}">
+      Diagnosis: <b>{{ prediction }}</b>
+    </p>
+    <p>Probability of Malignancy: <b>{{ probability }}</b></p>
+    <br>
+    <a href="/">🔙 Back to Form</a>
+  </div>
+</body>
+</html>
